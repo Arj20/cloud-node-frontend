@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import axios from "axios";
 
-const API_URL = "http://54.210.130.177:5000";
+const API_URL = "http://54.210.130.177:3000";
 
 function App() {
   const [tasks, setTasks] = useState([]);
